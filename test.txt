@@ -1,1 +1,5 @@
 this is a new test file
+
+!git remote add origin https://YASSIR26-eng:token@github.com/YASSIR26-eng/openapi.git
+!git branch -m main
+!git push -u origin main
